@@ -11,7 +11,7 @@ Make sure Linux is installed on your device. You can follow these [installation 
 
 1. Install other necessary packages
 
-    `sudo apt install clang clang-tidy clang-format`
+    `sudo apt install clang clang-tidy clang-format libx11-dev`
 
 1. Use the newest version of `clang++`
 
