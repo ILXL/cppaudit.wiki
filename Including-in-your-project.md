@@ -10,7 +10,7 @@ To include cppaudit to your project, you can use submodules, subtrees, or copy/p
 # Subtrees
 You can add cppaudit to your project via subtrees using the command below
 
-```git subtree add --prefix prob02/tools/cppaudit https://github.com/ILXL/cppaudit master --squash```
+```git subtree add --prefix prob02/tools/cppaudit https://github.com/ILXL/cppaudit main --squash```
 
 - prefix is the folder that will contain cppaudit
 - master is the branch
